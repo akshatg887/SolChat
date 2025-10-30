@@ -1,0 +1,5 @@
+# In backend/.gitignore or your root .gitignore
+.env
+node_modules/
+test-ledger
+target

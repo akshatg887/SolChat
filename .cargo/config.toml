@@ -1,0 +1,6 @@
+# Removed to avoid Cargo.lock version conflicts
+# [build]
+# target = "bpfel-unknown-unknown"
+
+# [unstable]
+# resolver = "2"
